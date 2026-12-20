@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>epiCCR · PESP-0006-2026</title>
+<meta name="description" content="Proyecto FEDER PESP-0006-2026: modelos predictivos de mortalidad en cáncer colorrectal y herramienta digital.">
+<style>
+:root{--c:#0b4f6c;--a:#e07a1f;--bg:#f5f8fa;--t:#1d2b33}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,Segoe UI,Roboto,sans-serif;color:var(--t);background:var(--bg)}
+header.nav{position:sticky;top:0;background:#fff;box-shadow:0 1px 6px #0002;z-index:9;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:.6rem 1.2rem}
+.brand{font-weight:800;color:var(--c);font-size:1.3rem}.brand span{color:var(--a)}
+nav a{margin-left:1rem;color:var(--c);text-decoration:none;font-weight:600;font-size:.95rem}nav a:hover{color:var(--a)}
+.hero{background:linear-gradient(135deg,#0b4f6c,#145a7a 60%,#1b7a9a);color:#fff;padding:4.5rem 1.2rem;text-align:center}
+.hero h1{margin:0 auto 1rem;max-width:900px;font-size:clamp(1.5rem,3.4vw,2.4rem);line-height:1.25}
+.hero p{max-width:760px;margin:0 auto 1.5rem;opacity:.92}.btn{display:inline-block;background:var(--a);color:#fff;padding:.7rem 1.4rem;border-radius:8px;text-decoration:none;font-weight:700;margin:.3rem}
+.btn.o{background:transparent;border:2px solid #fff}
+section{max-width:1080px;margin:auto;padding:3rem 1.2rem}h2{color:var(--c);border-left:6px solid var(--a);padding-left:.7rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+.card{background:#fff;border-radius:12px;padding:1.1rem;box-shadow:0 2px 8px #0001}.card h3{margin:.4rem 0 .2rem;font-size:1.05rem;color:var(--c)}.card p{margin:.2rem 0}
+.tag{background:#e6f1f5;color:var(--c);font-size:.75rem;font-weight:700;padding:.15rem .55rem;border-radius:99px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px #0001}
+th,td{padding:.7rem .9rem;text-align:left;border-bottom:1px solid #e3eaee;vertical-align:top}th{background:var(--c);color:#fff}
+.kpi{text-align:center}.kpi b{display:block;font-size:1.9rem;color:var(--a)}
+.steps{counter-reset:s}.steps .card:before{counter-increment:s;content:"Fase " counter(s);color:var(--a);font-weight:800}
+footer{background:#10303f;color:#cfe0e8;padding:2rem 1.2rem;text-align:center;font-size:.9rem}footer a{color:#fff}
+.note{background:#fff7ec;border-left:4px solid var(--a);padding:.8rem 1rem;border-radius:6px}
+</style></head><body>
+<header class="nav"><div class="brand">epi<span>CCR</span></div><nav>
+<a href="#proyecto">Proyecto</a><a href="#objetivos">Objetivos</a><a href="#metodologia">Metodología</a><a href="#herramienta">Herramienta</a><a href="#equipo">Equipo</a><a href="#difusion">Resultados</a><a href="#financiacion">Financiación</a><a href="#contacto">Contacto</a></nav></header>
+
+<div class="hero"><h1>Optimización de modelos predictivos de mortalidad en pacientes con cáncer colorrectal y estimación al ingreso mediante herramienta digital</h1>
+<p>Un enfoque de ciencia de datos aplicado a registros clínico-administrativos españoles (RAE-CMBD 2016-2022).<br><b>Expediente PESP-0006-2026 · Programa Andalucía FEDER 2021-2027 · Salud Pública y One Health</b></p>
+<a class="btn" href="#herramienta">Herramienta digital</a><a class="btn o" href="#proyecto">Conocer el proyecto</a></div>
+
+<section><div class="grid">
+<div class="card kpi"><b>2016-2022</b>Hospitalizaciones por CCR (RAE-CMBD)</div>
+<div class="card kpi"><b>6.000-7.000</b>Ingresos anuales por CCR en Andalucía</div>
+<div class="card kpi"><b>+0,10</b>Mejora esperada del C-statistic frente a modelos de referencia</div>
+<div class="card kpi"><b>86/100</b>Puntuación en la evaluación CSyC 2026</div></div></section>
+
+<section id="proyecto"><h2>El proyecto</h2>
+<p>Estudio observacional, analítico y retrospectivo que desarrolla y valida un modelo optimizado de <b>mortalidad intrahospitalaria en cáncer colorrectal (CCR)</b>, superando las limitaciones del score SCMS previo del equipo (baja sensibilidad por desbalanceo de clases). El modelo se integra en un recurso digital interactivo (web y App) que estima el riesgo al ingreso, monitoriza patrones poblacionales y detecta inconsistencias entre centros, como instrumento de calidad asistencial y planificación de recursos.</p>
+<p><b>Hipótesis principal:</b> los modelos de machine learning combinados con técnicas de manejo del desbalanceo aumentarán la capacidad discriminativa (C-statistic) en torno a +0,10 sobre los modelos de referencia.<br><b>Hipótesis específica:</b> es viable una calculadora de riesgo basada en ML que permita estimaciones rápidas y precisas al ingreso.</p></section>
+
+<section id="objetivos"><h2>Objetivos</h2><div class="grid">
+<div class="card"><span class="tag">General</span><p>Desarrollar y validar un modelo predictivo optimizado de mortalidad intrahospitalaria en CCR con ML y balanceo de datos, con interpretabilidad SHAP.</p></div>
+<div class="card"><span class="tag">OE1</span><p>Caracterizar las hospitalizaciones por CCR y sus diferencias territoriales y por sexo (2016-2022).</p></div>
+<div class="card"><span class="tag">OE2</span><p>Desarrollar y comparar modelos sensibles al sexo (AUC-ROC, sensibilidad, especificidad, precisión, F1).</p></div>
+<div class="card"><span class="tag">OE3</span><p>Analizar el impacto de la selección y el balanceo de variables (índices de propensión, SMOTE).</p></div>
+<div class="card"><span class="tag">OE4</span><p>Implementar un sistema web de apoyo a la decisión clínica con explicaciones interpretables.</p></div></div></section>
+
+<section id="metodologia"><h2>Metodología y fases</h2>
+<div class="grid steps">
+<div class="card"><h3>Análisis de datos y modelos</h3><p>Depuración del CMBD, análisis exploratorio, undersampling, oversampling, SMOTEENN y propensity score. Regresión logística, SVM, AdaBoost, Random Forest e inferencia bayesiana. Validación k-fold e interpretabilidad SHAP.</p></div>
+<div class="card"><h3>Recurso digital interactivo</h3><p>Diseño de interfaz, backend con el modelo, pruebas de usabilidad, despliegue de web y App y validación piloto en entorno real.</p></div>
+<div class="card"><h3>Divulgación y transferencia</h3><p>Propiedad intelectual, publicaciones Q1-Q2, congresos, Noche Europea de los Investigadores, Café con Ciencia y talleres con la AECC.</p></div></div>
+<p class="note"><b>Perspectiva de género:</b> análisis estratificado por sexo, con calibración para garantizar igual precisión en mujeres y varones.</p></section>
+
+<section id="herramienta"><h2>Herramienta digital</h2><table>
+<tr><th>Recurso</th><th>Estado</th><th>Acceso</th></tr>
+<tr><td>Calculadora CCR previa (modelo SCMS, cirugía de CCR)</td><td>Disponible (versión previa)</td><td><a href="https://calculadora-ccr.web.app/" target="_blank" rel="noopener">calculadora-ccr.web.app</a></td></tr>
+<tr><td>Calculadora epiCCR (modelo ML optimizado, web)</td><td>En desarrollo</td><td>Próximamente</td></tr>
+<tr><td>App móvil epiCCR</td><td>En desarrollo</td><td>Próximamente</td></tr></table>
+<p><small>Herramienta de apoyo a la decisión con fines de investigación; no sustituye el juicio clínico.</small></p></section>
+
+<section id="equipo"><h2>Equipo investigador</h2><div class="grid"><div class="card"><span class="tag">IP</span><h3>Juan Manuel García Torrecillas</h3><p>Medicina Familiar y Comunitaria · Epidemiología</p><small>H. U. Torrecárdenas · CIBERESP</small></div><div class="card"><span class="tag">IP</span><h3>María del Carmen Lea Pereira</h3><p>Medicina Interna</p><small>H. U. Torrecárdenas</small></div><div class="card"><span class="tag">Colaboradora</span><h3>Regina Rodríguez Martínez</h3><p>Medicina Familiar y Comunitaria (Urgencias)</p><small>H. U. Torrecárdenas</small></div><div class="card"><span class="tag">Colaborador</span><h3>Juan Torres Melero</h3><p>Cirugía Digestiva</p><small>Hospital de Poniente</small></div><div class="card"><span class="tag">Colaborador</span><h3>Fernando Reche Lorite</h3><p>Estadística e Investigación Operativa</p><small>Universidad de Almería</small></div><div class="card"><span class="tag">Colaborador</span><h3>Antonio Jesús Fernández García</h3><p>Informática · IA (ML/DL)</p><small>Universidad de Almería</small></div><div class="card"><span class="tag">Colaborador</span><h3>Juan José López Ramos</h3><p>Informática de Sistemas · Unidad TIC</p><small>Unidad TIC provincial</small></div><div class="card"><span class="tag">Colaborador</span><h3>José Galván Espinosa</h3><p>Economía · Gestión</p><small>Gestión provincial</small></div><div class="card"><span class="tag">Colaborador</span><h3>José Antonio Morales Molina</h3><p>Farmacia Hospitalaria</p><small>Servicio de Farmacia</small></div></div></section>
+
+<section id="difusion"><h2>Publicaciones y resultados</h2><table>
+<tr><th>Tipo</th><th>Referencia</th></tr>
+<tr><td>Previa</td><td>García-Torrecillas JM et al. Predictive Model of the Risk of In-Hospital Mortality in Colorectal Cancer Surgery, Based on the Minimum Basic Data Set. <i>Int J Environ Res Public Health</i> 2020;17(12):4216. <a href="https://doi.org/10.3390/ijerph17124216">doi</a></td></tr>
+<tr><td>Previa</td><td>García-Torrecillas JM et al. Spatial and temporal variations in Spain in the standardised ratio of in-hospital mortality due to colorectal cancer, 2008-2014. <i>BMC Cancer</i> 2019;19:310. <a href="https://doi.org/10.1186/s12885-019-5502-y">doi</a></td></tr>
+<tr><td>Proyecto</td><td>Manuscrito en preparación/envío a <i>BMC Cancer</i> (financiación PESP-0006-2026).</td></tr>
+<tr><td>Comunicaciones</td><td>Se actualizará con congresos y eventos.</td></tr></table>
+<p>Etiqueta de referencia: <b>#epiCCR</b></p></section>
+
+<section id="financiacion"><h2>Financiación y entidades</h2><div class="card">
+<p>Proyecto financiado por el <b>Fondo Europeo de Desarrollo Regional (FEDER)</b>, Programa Andalucía FEDER 2021-2027, convocatoria CSyC 2026 (Consejería de Sanidad, Presidencia y Emergencias de la Junta de Andalucía), modalidad Proyectos Estratégicos de investigación en Salud Pública y One Health. Expediente <b>PESP-0006-2026</b>.</p>
+<p><b>Entidad beneficiaria:</b> Fundación para la Investigación Biosanitaria de Andalucía Oriental – Alejandro Otero (FIBAO).<br><b>Centros:</b> Hospital Universitario Torrecárdenas, Hospital de Poniente, Universidad de Almería, FIBAO.</p></div></section>
+
+<section id="contacto"><h2>Contacto</h2><div class="card"><p><b>Investigadores principales:</b> Juan Manuel García Torrecillas y María del Carmen Lea Pereira.<br>Unidad de Investigación Biomédica, Hospital Universitario Torrecárdenas, Almería.<br>Correo: <a href="mailto:CORREO@DOMINIO.es">CORREO@DOMINIO.es</a></p></div></section>
+<footer>© 2026 epiCCR · PESP-0006-2026 · Cofinanciado por la Unión Europea (FEDER)<br>Añadir logotipos: FEDER/UE, Junta de Andalucía, FIBAO, HUT, UAL.</footer>
+</body></html>
