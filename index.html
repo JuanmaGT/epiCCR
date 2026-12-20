@@ -21,6 +21,11 @@ th,td{padding:.7rem .9rem;text-align:left;border-bottom:1px solid #e3eaee;vertic
 .steps{counter-reset:s}.steps .card:before{counter-increment:s;content:"Fase " counter(s);color:var(--a);font-weight:800}
 footer{background:#10303f;color:#cfe0e8;padding:2rem 1.2rem;text-align:center;font-size:.9rem}footer a{color:#fff}
 .note{background:#fff7ec;border-left:4px solid var(--a);padding:.8rem 1rem;border-radius:6px}
+.destacado{display:flex;gap:1.4rem;align-items:flex-start;background:linear-gradient(135deg,#ffffff,#e9f3f7);border-left:8px solid var(--a);border-radius:14px;padding:1.6rem 1.8rem;box-shadow:0 6px 20px #0b4f6c2e;font-size:1.12rem;line-height:1.7}
+.destacado .ico{flex:0 0 68px;height:68px;border-radius:50%;background:var(--c);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px #0b4f6c55}
+.destacado .ico svg{width:38px;height:38px}
+.destacado b{color:var(--c)}.destacado p{margin:.4rem 0 1rem}.destacado .txt p:last-child{margin-bottom:0}
+@media(max-width:600px){.destacado{flex-direction:column;align-items:center;text-align:left}}
 </style></head><body>
 <header class="nav"><div class="brand">epi<span>CCR</span></div><nav>
 <a href="#proyecto">Proyecto</a><a href="#objetivos">Objetivos</a><a href="#metodologia">Metodología</a><a href="#herramienta">Herramienta</a><a href="#equipo">Equipo</a><a href="#difusion">Resultados</a><a href="#financiacion">Financiación</a><a href="#contacto">Contacto</a></nav></header>
@@ -36,8 +41,11 @@ footer{background:#10303f;color:#cfe0e8;padding:2rem 1.2rem;text-align:center;fo
 <div class="card kpi"><b>86/100</b>Puntuación en la evaluación CSyC 2026</div></div></section>
 
 <section id="proyecto"><h2>El proyecto</h2>
+<div class="destacado">
+<div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/><path d="M6 14l3-3 2 2 4-4" stroke="#e07a1f"/></svg></div>
+<div class="txt">
 <p>Estudio observacional, analítico y retrospectivo que desarrolla y valida un modelo optimizado de <b>mortalidad intrahospitalaria en cáncer colorrectal (CCR)</b>, superando las limitaciones del score SCMS previo del equipo (baja sensibilidad por desbalanceo de clases). El modelo se integra en un recurso digital interactivo (web y App) que estima el riesgo al ingreso, monitoriza patrones poblacionales y detecta inconsistencias entre centros, como instrumento de calidad asistencial y planificación de recursos.</p>
-<p><b>Hipótesis principal:</b> los modelos de machine learning combinados con técnicas de manejo del desbalanceo aumentarán la capacidad discriminativa (C-statistic) en torno a +0,10 sobre los modelos de referencia.<br><b>Hipótesis específica:</b> es viable una calculadora de riesgo basada en ML que permita estimaciones rápidas y precisas al ingreso.</p></section>
+<p><b>Hipótesis principal:</b> los modelos de machine learning combinados con técnicas de manejo del desbalanceo aumentarán la capacidad discriminativa (C-statistic) en torno a +0,10 sobre los modelos de referencia.<br><b>Hipótesis específica:</b> es viable una calculadora de riesgo basada en ML que permita estimaciones rápidas y precisas al ingreso.</p></div></div></section>
 
 <section id="objetivos"><h2>Objetivos</h2><div class="grid">
 <div class="card"><span class="tag">General</span><p>Desarrollar y validar un modelo predictivo optimizado de mortalidad intrahospitalaria en CCR con ML y balanceo de datos, con interpretabilidad SHAP.</p></div>
